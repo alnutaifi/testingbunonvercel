@@ -1,11 +1,11 @@
 {
   "name": "testingbunonvercel",
-  "module": "index.ts",
+  "module": "server.ts",
   "type": "module",
   "private": true,
   "scripts": {
-    "start": "bun run index.ts",
-    "dev": "bun --hot index.ts"
+    "start": "bun run server.ts",
+    "dev": "bun --hot server.ts"
   },
   "devDependencies": {
     "@types/bun": "latest"
